@@ -25,7 +25,10 @@
       "dependencies": [],
       "addedDate": "2026-10-10",
       "popularity": 23,
-      "iconURL": "https://raw.githubusercontent.com/andrews05/evstuff/master/plugins/fhicon.png"
+      "iconURL": "https://raw.githubusercontent.com/andrews05/evstuff/master/plugins/fhicon.png",
+      "screenshotURLs": [
+        "https://i.ytimg.com/vi/1w2sw29BKpE/maxresdefault.jpg"
+      ]
     },
     {
       "id": "femme-fatale",
@@ -111,7 +114,10 @@
       "dependencies": [],
       "addedDate": "2026-10-10",
       "popularity": 20,
-      "iconURL": "https://raw.githubusercontent.com/andrews05/evstuff/master/plugins/evicon.png"
+      "iconURL": "https://raw.githubusercontent.com/andrews05/evstuff/master/plugins/evicon.png",
+      "screenshotURLs": [
+        "https://static.wikitide.net/evnovawiki/2/22/EV_pict_131.png"
+      ]
     },
     {
       "id": "ev-override-for-nova",
@@ -137,7 +143,11 @@
       "dependencies": [],
       "addedDate": "2026-10-10",
       "popularity": 19,
-      "iconURL": "https://raw.githubusercontent.com/andrews05/evstuff/master/plugins/evoicon.png"
+      "iconURL": "https://raw.githubusercontent.com/andrews05/evstuff/master/plugins/evoicon.png",
+      "screenshotURLs": [
+        "https://static.wikitide.net/evnovawiki/e/eb/Override_pict_131.png",
+        "https://static.wikitide.net/evnovawiki/1/10/Override_pict_10005.png"
+      ]
     },
     {
       "id": "rev",
@@ -164,7 +174,14 @@
       ],
       "addedDate": "2026-10-10",
       "popularity": 18,
-      "iconURL": "https://raw.githubusercontent.com/andrews05/evstuff/master/plugins/revicon.png"
+      "iconURL": "https://raw.githubusercontent.com/andrews05/evstuff/master/plugins/revicon.png",
+      "screenshotURLs": [
+        "https://static.wikitide.net/evnovawiki/7/7b/REV_pict_131.png",
+        "https://static.wikitide.net/evnovawiki/f/f2/REV_pict_8000.png",
+        "https://static.wikitide.net/evnovawiki/9/97/REV_pict_8200.png",
+        "https://static.wikitide.net/evnovawiki/0/07/REV_pict_10000.png",
+        "https://i.ytimg.com/vi/BUQi1-pzTa4/maxresdefault.jpg"
+      ]
     },
     {
       "id": "cold-fusion-for-nova",
@@ -353,7 +370,10 @@
       "dependencies": [],
       "addedDate": "2026-10-10",
       "popularity": 11,
-      "iconURL": "https://static.wikitide.net/evnovawiki/8/88/ARPIA2_pict_131.png"
+      "iconURL": "https://static.wikitide.net/evnovawiki/3/3b/ArpiaInsignia.jpg",
+      "screenshotURLs": [
+        "https://static.wikitide.net/evnovawiki/8/88/ARPIA2_pict_131.png"
+      ]
     },
     {
       "id": "white-dwarf",
@@ -439,7 +459,8 @@
       "minNovaSwiftVersion": "1.0",
       "dependencies": [],
       "addedDate": "2026-10-10",
-      "popularity": 8
+      "popularity": 8,
+      "iconURL": "https://escape-velocity.games/icons/SFA.png"
     },
     {
       "id": "ashen-galaxy",
@@ -466,7 +487,13 @@
       "dependencies": [],
       "addedDate": "2026-10-10",
       "popularity": 7,
-      "iconURL": "https://static.wikitide.net/evnovawiki/a/a9/Ashen_Galaxy_Banner.png"
+      "iconURL": "https://static.wikitide.net/evnovawiki/a/a9/Ashen_Galaxy_Banner.png",
+      "screenshotURLs": [
+        "https://i.ytimg.com/vi/brIEwk3K9K8/maxresdefault.jpg",
+        "https://i.ytimg.com/vi/ozYP6kDdRTU/maxresdefault.jpg",
+        "https://i.ytimg.com/vi/jYuld37ox7M/hqdefault.jpg",
+        "https://i.ytimg.com/vi/Qs3TK1nTKNo/maxresdefault.jpg"
+      ]
     },
     {
       "id": "brotherhood-of-the-kestrel",
@@ -490,7 +517,8 @@
       "minNovaSwiftVersion": "1.0",
       "dependencies": [],
       "addedDate": "2026-10-10",
-      "popularity": 6
+      "popularity": 6,
+      "iconURL": "https://escape-velocity.games/icons/BOTK.png"
     },
     {
       "id": "acheron",
@@ -544,7 +572,13 @@
       "minNovaSwiftVersion": "1.0",
       "dependencies": [],
       "addedDate": "2026-10-10",
-      "popularity": 4
+      "popularity": 4,
+      "screenshotURLs": [
+        "https://i.ytimg.com/vi/2PpSs0UI8Fc/maxresdefault.jpg",
+        "https://i.ytimg.com/vi/S5eVe6TPBuI/maxresdefault.jpg",
+        "https://i.ytimg.com/vi/-ZF5X7AA4_o/maxresdefault.jpg"
+      ],
+      "iconURL": "https://escape-velocity.games/icons/ROP.png"
     },
     {
       "id": "pale",
@@ -631,7 +665,8 @@
         "ev-classic-for-nova"
       ],
       "addedDate": "2026-10-10",
-      "popularity": 1
+      "popularity": 1,
+      "iconURL": "https://escape-velocity.games/icons/EVGE.png"
     },
     {
       "id": "colosseum",
@@ -656,7 +691,14 @@
       "dependencies": [],
       "addedDate": "2026-10-10",
       "popularity": 4,
-      "iconURL": "https://static.wikitide.net/evnovawiki/f/fe/Colosseum_Banner.png"
+      "iconURL": "https://static.wikitide.net/evnovawiki/f/fe/Colosseum_Banner.png",
+      "screenshotURLs": [
+        "https://static.wikitide.net/evnovawiki/3/3d/CTClogo3.png",
+        "https://static.wikitide.net/evnovawiki/4/4c/1v1_Duel.png",
+        "https://static.wikitide.net/evnovawiki/b/ba/Buying_a_Lynx.png",
+        "https://i.ytimg.com/vi/wbNgyhM1IdE/maxresdefault.jpg",
+        "https://i.ytimg.com/vi/6DhQV15ROMU/maxresdefault.jpg"
+      ]
     },
     {
       "id": "age-of-the-council",
@@ -703,7 +745,10 @@
       "dependencies": [],
       "addedDate": "2026-10-10",
       "popularity": 3,
-      "iconURL": "https://static.wikitide.net/evnovawiki/0/07/Anathemasmall.jpg"
+      "iconURL": "https://static.wikitide.net/evnovawiki/0/07/Anathemasmall.jpg",
+      "screenshotURLs": [
+        "https://static.wikitide.net/evnovawiki/0/07/Anathemasmall.jpg"
+      ]
     },
     {
       "id": "arena",
@@ -750,7 +795,12 @@
       "minNovaSwiftVersion": "1.0",
       "dependencies": [],
       "addedDate": "2026-10-10",
-      "popularity": 3
+      "popularity": 3,
+      "screenshotURLs": [
+        "https://www.ixoft.com/ev/_pix/clavius_splash.jpg",
+        "https://preview.redd.it/7o4ed3bq2ps81.jpg?width=700&format=pjpg&auto=webp&s=0a0ff78c827407cf515fdf04fdc62b63af151522"
+      ],
+      "iconURL": "https://escape-velocity.games/icons/Clavius.png"
     },
     {
       "id": "evo-expanded",
@@ -873,7 +923,8 @@
       "minNovaSwiftVersion": "1.0",
       "dependencies": [],
       "addedDate": "2026-10-10",
-      "popularity": 3
+      "popularity": 3,
+      "iconURL": "https://escape-velocity.games/icons/HOD.png"
     },
     {
       "id": "new-horizons",
@@ -916,12 +967,27 @@
       ],
       "sizeBytes": 13500911,
       "sha256": "41c6e0f9d091163860b0838d5091ff981be2aa026da82ebc13c73b5d6bc230c3",
-      "homepageURL": "https://download.escape-velocity.games/",
+      "homepageURL": "https://www.nexusmods.com/escapevelocitynova/mods/12",
       "license": "Fan-made plug-in. NovaSwift links to the community archive download and does not host or redistribute the file.",
       "minNovaSwiftVersion": "1.0",
       "dependencies": [],
       "addedDate": "2026-10-10",
-      "popularity": 5
+      "popularity": 5,
+      "screenshotURLs": [
+        "https://staticdelivery.nexusmods.com/mods/3293/images/12/12-1787986634-1459982633.png",
+        "https://staticdelivery.nexusmods.com/mods/3293/images/12/12-1787986629-1356405532.png",
+        "https://staticdelivery.nexusmods.com/mods/3293/images/12/12-1787904434-406613204.jpg",
+        "https://staticdelivery.nexusmods.com/mods/3293/images/12/12-1787986642-1101103320.png",
+        "https://staticdelivery.nexusmods.com/mods/3293/images/12/12-1787986644-441513921.png",
+        "https://staticdelivery.nexusmods.com/mods/3293/images/12/12-1787986639-1798763745.png",
+        "https://staticdelivery.nexusmods.com/mods/3293/images/12/12-1787904437-1081092884.jpg",
+        "https://staticdelivery.nexusmods.com/mods/3293/images/12/12-1787904434-1608204617.jpg",
+        "https://staticdelivery.nexusmods.com/mods/3293/images/12/12-1787986647-120492253.png",
+        "https://staticdelivery.nexusmods.com/mods/3293/images/12/12-1787986633-1736471960.png",
+        "https://staticdelivery.nexusmods.com/mods/3293/images/12/12-1787986638-2004016595.png",
+        "https://staticdelivery.nexusmods.com/mods/3293/images/12/12-1787986629-1643667045.png"
+      ],
+      "iconURL": "https://sereema.de/PlugPack/Documentation/Images/PlugPack.png"
     },
     {
       "id": "secession",
@@ -1676,7 +1742,12 @@
         "ev-classic-for-nova"
       ],
       "addedDate": "2026-11-24",
-      "popularity": 0
+      "popularity": 0,
+      "screenshotURLs": [
+        "https://preview.redd.it/4tm2w0nnpc3e1.png?width=1361&format=png&auto=webp&s=9b106344ea5cd28b6b4f1fc1425304b307fa0f84",
+        "https://preview.redd.it/atwk9qslpc3e1.png?width=1353&format=png&auto=webp&s=4d078c4730f40317d245d4074e027922396a0a8f",
+        "https://preview.redd.it/idlftrmmpc3e1.png?width=1686&format=png&auto=webp&s=bdd7f824112d2cd6116a98d168853c391d09df41"
+      ]
     },
     {
       "id": "ktech-outfits",
@@ -1779,7 +1850,10 @@
         "ev-classic-for-nova"
       ],
       "addedDate": "2026-11-24",
-      "popularity": 0
+      "popularity": 0,
+      "screenshotURLs": [
+        "https://web.archive.org/web/19991116035238im_/http://www.openworld.co.uk/staff/evweb/images/map.gif"
+      ]
     },
     {
       "id": "star-wars-ana",
