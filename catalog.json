@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-24",
+  "updated": "2026-11-30",
   "plugins": [
     {
       "id": "frozen-heart",
@@ -25,10 +25,7 @@
       "dependencies": [],
       "addedDate": "2026-10-10",
       "popularity": 23,
-      "iconURL": "https://raw.githubusercontent.com/andrews05/evstuff/master/plugins/fhicon.png",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/andrews05/evstuff/master/plugins/fhicon-large.png"
-      ]
+      "iconURL": "https://raw.githubusercontent.com/andrews05/evstuff/master/plugins/fhicon.png"
     },
     {
       "id": "femme-fatale",
@@ -53,10 +50,7 @@
       "dependencies": [],
       "addedDate": "2026-10-10",
       "popularity": 22,
-      "iconURL": "https://raw.githubusercontent.com/andrews05/evstuff/master/plugins/fficon.png",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/andrews05/evstuff/master/plugins/fficon-large.png"
-      ]
+      "iconURL": "https://raw.githubusercontent.com/andrews05/evstuff/master/plugins/fficon.png"
     },
     {
       "id": "polycon-ev",
@@ -66,7 +60,8 @@
       "summary": "A large original total conversion with its own galaxy, ships, and storyline.",
       "description": "A full total conversion built from scratch by AnubisTTP with an original setting, galaxy, ships, and missions, distinct from the stock EV Nova universe. Quick-play launcher included, or install manually by swapping in the supplied Nova Files.",
       "tags": [
-        "original setting"
+        "original setting",
+        "story"
       ],
       "isTotalConversion": true,
       "downloadURLs": [
@@ -84,6 +79,11 @@
       "screenshotURLs": [
         "https://static.wikitide.net/evnovawiki/a/a4/Polycon_EV_Banner.png",
         "https://static.wikitide.net/evnovawiki/c/c9/Polycon_Intro_1.png",
+        "https://static.wikitide.net/evnovawiki/d/d8/Polycon_Intro_2.png",
+        "https://static.wikitide.net/evnovawiki/0/07/Polycon_Intro_3.png",
+        "https://static.wikitide.net/evnovawiki/e/eb/Polycon_Intro_4.png",
+        "https://static.wikitide.net/evnovawiki/3/30/Polycon_Intro_5.png",
+        "https://static.wikitide.net/evnovawiki/5/56/Polycon_Intro_6.png",
         "https://static.wikitide.net/evnovawiki/4/47/Polycon_Star_Map.png"
       ]
     },
@@ -96,7 +96,8 @@
       "description": "A port of Ambrosia Software's original Escape Velocity — the first game in the series — onto the EV Nova engine, designed to look and feel as close to the 1996 original as possible. Includes optional fix plug-ins (manual flares, an AI rocket-range hack, and a bundle of gameplay bug fixes) alongside the main scenario. Requires the included \"Sillycon\" font for authentic interface text.",
       "tags": [
         "classic",
-        "port"
+        "port",
+        "story"
       ],
       "isTotalConversion": true,
       "downloadURLs": [
@@ -110,10 +111,7 @@
       "dependencies": [],
       "addedDate": "2026-10-10",
       "popularity": 20,
-      "iconURL": "https://raw.githubusercontent.com/andrews05/evstuff/master/plugins/evicon.png",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/andrews05/evstuff/master/plugins/evicon-large.png"
-      ]
+      "iconURL": "https://raw.githubusercontent.com/andrews05/evstuff/master/plugins/evicon.png"
     },
     {
       "id": "ev-override-for-nova",
@@ -124,7 +122,8 @@
       "description": "A port of Ambrosia Software's EV Override — the second game in the series — onto the EV Nova engine. Designed to match the original's look and feel; several other catalog entries (EVO Extras, EVO Facelift, Cold Fusion for Nova) build on top of this one. Requires the included \"Sillycon\" font.",
       "tags": [
         "classic",
-        "port"
+        "port",
+        "story"
       ],
       "isTotalConversion": true,
       "downloadURLs": [
@@ -138,10 +137,7 @@
       "dependencies": [],
       "addedDate": "2026-10-10",
       "popularity": 19,
-      "iconURL": "https://raw.githubusercontent.com/andrews05/evstuff/master/plugins/evoicon.png",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/andrews05/evstuff/master/plugins/evoicon-large.png"
-      ]
+      "iconURL": "https://raw.githubusercontent.com/andrews05/evstuff/master/plugins/evoicon.png"
     },
     {
       "id": "rev",
@@ -228,7 +224,6 @@
       "popularity": 16,
       "iconURL": "https://raw.githubusercontent.com/andrews05/evstuff/master/plugins/flicon.png",
       "screenshotURLs": [
-        "https://static.wikitide.net/evnovawiki/6/6c/Facelift_pict_10000.png",
         "https://static.wikitide.net/evnovawiki/1/17/Facelift_pict_10000_2.png"
       ]
     },
@@ -338,14 +333,15 @@
       "name": "ARPIA2",
       "author": "Peter \"Pace\" Craddock and the ARPIA Team",
       "version": "1.0",
-      "summary": "An acclaimed, puzzle-driven total conversion with a new galaxy, governments, and branching story.",
-      "description": "A large, highly-regarded total conversion by Peter \"Pace\" Craddock and the ARPIA Team (graphics, ship art, planet art, mission design credited across the team in-readme). Features an original galaxy, new governments, and a branching story with missions that expect the player to actually think — read the included ReadMe before diving in, especially for the riddle-solving sections. Do not delete any of the extra files/folders the plug-in installs alongside itself.",
+      "summary": "An acclaimed, puzzle-driven plug-in with its own galaxy, governments, and branching story. It loads on top of Nova.",
+      "description": "A large plug-in by Peter \"Pace\" Craddock and the ARPIA Team (graphics, ship art, planet art, and mission design are credited in the readme). It does not replace Nova Files: the download is a Plug-Ins folder, so it runs on top of your Nova data, the same way the original game loads it. It has its own galaxy, governments, and a branching story whose missions expect you to think. Read the included ReadMe before you start, especially the riddle sections, and keep the extra files and folders it installs.",
       "tags": [
         "story",
         "puzzles",
-        "original setting"
+        "original setting",
+        "gameplay"
       ],
-      "isTotalConversion": true,
+      "isTotalConversion": false,
       "downloadURLs": [
         "https://download.escape-velocity.games/ARPIA2.zip"
       ],
@@ -394,11 +390,13 @@
       "author": "DrFive",
       "version": "1.0",
       "summary": "A large-scale rebalance and expansion of the base Nova scenario, not a new galaxy.",
-      "description": "A \"total expansion\" plug-in for the base EV Nova scenario by DrFive (the same author as White Dwarf): rebalances combat, fixes bugs and design issues in the original game, and adds new ships, missions, outfits, and places to explore that aim to feel native to the Nova universe. Many of the stronger ship variants are gated behind side missions, hidden upgrades, or rare shipyards rather than being available outright.",
+      "description": "A \"total expansion\" plug-in for the base EV Nova scenario by DrFive (the same author as White Dwarf): rebalances combat, fixes bugs and design issues in the original game, and adds new ships, missions, outfits, and places to explore that aim to feel native to the Nova universe. Many of the stronger ship variants are gated behind side missions, hidden upgrades, or rare shipyards rather than being available outright. The same expansion is published on Nexus Mods as mod 9. Install the .rez files from the main folder into Nova Plug-Ins, and leave Nova Files alone.",
       "tags": [
         "patch",
         "rebalance",
-        "expansion"
+        "expansion",
+        "story",
+        "ships"
       ],
       "isTotalConversion": false,
       "downloadURLs": [
@@ -406,7 +404,7 @@
       ],
       "sha256": "a17c3ea0dbc9b6cfe2af588c484b4146c54e40d83dd1d345cd31521362fbc76b",
       "sizeBytes": 237149000,
-      "homepageURL": "https://download.escape-velocity.games/",
+      "homepageURL": "https://www.nexusmods.com/escapevelocitynova/mods/9",
       "license": "Fan-made plug-in. NovaSwift links to the author's original download and does not host or redistribute the file.",
       "minNovaSwiftVersion": "1.0",
       "dependencies": [],
@@ -423,7 +421,8 @@
       "tags": [
         "star trek",
         "alpha",
-        "unfinished"
+        "unfinished",
+        "story"
       ],
       "isTotalConversion": true,
       "downloadURLs": [
@@ -447,7 +446,9 @@
       "description": "A total conversion built around a thin but serviceable plot — humans fighting a technologically advanced alien threat — with gameplay centered heavily on combat. Adds dozens of original ships and weapons using Meowx's graphics set, spread across more than two hundred systems, with a campaign to keep you oriented while you fight.",
       "tags": [
         "combat",
-        "aliens"
+        "aliens",
+        "gameplay",
+        "ships"
       ],
       "isTotalConversion": true,
       "downloadURLs": [
@@ -471,7 +472,8 @@
       "summary": "A consolidation of the classic \"Empire\" series of plug-ins into one total conversion.",
       "description": "Brings together the long-running \"Empire\" series of community plug-ins (originally for EV Classic) into a single consolidated total conversion for the Nova engine. Attribution for the underlying Empire-series work is spread across multiple original contributors from the classic-EV era; this package is the community's effort to preserve and unify it.",
       "tags": [
-        "classic lineage"
+        "classic lineage",
+        "story"
       ],
       "isTotalConversion": true,
       "downloadURLs": [
@@ -495,7 +497,8 @@
       "description": "A compact total conversion by Crusader Alpha, released in 2008, that completely replaces the Nova scenario with new ships, weapons, missions, outfits, and graphics inside a deliberately small galaxy (the Trikeratos Alliance). Aims for depth over breadth — a tighter, more focused scenario rather than a sprawling one.",
       "tags": [
         "focused",
-        "original setting"
+        "original setting",
+        "story"
       ],
       "isTotalConversion": true,
       "downloadURLs": [
@@ -523,7 +526,8 @@
       "description": "Originally one of the standout expansion sets for the first Escape Velocity, created by Tim Isles, later ported onto the Nova engine by Agee (MacDevil). Play it as its own scenario, distinct from stock Nova.",
       "tags": [
         "classic lineage",
-        "port"
+        "port",
+        "story"
       ],
       "isTotalConversion": true,
       "downloadURLs": [
@@ -672,12 +676,12 @@
       "name": "Anathema Saga",
       "author": "Archon (ported to Nova)",
       "version": "0.0.2 b0",
-      "summary": "A work-in-progress story plug-in saga set in its own universe, with graphics and data in several parts.",
-      "description": "Early beta of the Anathema saga. Ships as several graphics and data plug-ins; it includes a variant of the data file for use with a Shields plug-in, so only keep the one that matches your setup.",
+      "summary": "A work-in-progress story plug-in set in its own universe, in several graphics and data parts.",
+      "description": "Early beta of the Anathema saga. It ships as graphics and data plug-ins in a Plug-Ins folder, so it loads on top of Nova rather than as its own scenario. One data file is a variant for use with a Shields plug-in; keep only the one that matches your setup.",
       "tags": [
         "story"
       ],
-      "isTotalConversion": true,
+      "isTotalConversion": false,
       "downloadURLs": [
         "https://download.escape-velocity.games/Anathema%20Saga%20v0.0.2%20b0.zip"
       ],
@@ -741,10 +745,10 @@
     {
       "id": "evo-expanded",
       "name": "EVO Expanded",
-      "author": "Community (author not stated)",
+      "author": "Chris Paff",
       "version": "1.0",
-      "summary": "An expansion for EV Override, packaged to run on the Nova engine.",
-      "description": "A larger Override expansion with extra graphics and data, packaged with the Override data files needed to play it.",
+      "summary": "Chris Paff's expansion for EV Override: more stories and balance changes, packaged with Override's data so it plays as that scenario.",
+      "description": "EVO Expanded blends into Guy's EV Override port and adds stories, balance changes, and features that need the Nova engine. This download includes the Override Nova Files, so NovaSwift runs it as that scenario rather than as a plug-in on stock Nova. Chris Paff also published it on Nexus Mods (mod 2) and allows reuse with credit.",
       "tags": [
         "story",
         "classic"
@@ -755,12 +759,15 @@
       ],
       "sizeBytes": 12076007,
       "sha256": "613673e3f97c6cc20c9693b8ee7b59fe5456942b418bb9e4a4750afb6fc7e5c2",
-      "homepageURL": "https://download.escape-velocity.games/",
+      "homepageURL": "https://www.nexusmods.com/escapevelocitynova/mods/2",
       "license": "Fan-made plug-in. NovaSwift links to the community archive download and does not host or redistribute the file.",
       "minNovaSwiftVersion": "1.0",
       "dependencies": [],
       "addedDate": "2026-10-10",
-      "popularity": 2
+      "popularity": 2,
+      "screenshotURLs": [
+        "https://staticdelivery.nexusmods.com/mods/3293/images/headers/2_1591724055.png"
+      ]
     },
     {
       "id": "evo-magma",
@@ -815,12 +822,13 @@
       "name": "Heart and Sol",
       "author": "Community (author not stated)",
       "version": "Beta",
-      "summary": "A beta total conversion with new ships, outfits, missions and landing art.",
-      "description": "A beta of Heart and Sol, a large total conversion with its own ships, outfits, missions, landing pictures and splash screens. Includes a small Nova asteroid fix and music.",
+      "summary": "A beta plug-in with new ships, outfits, missions, and landing art, loaded on top of Nova.",
+      "description": "A beta of Heart and Sol. The download is a Plug-Ins folder, not a replacement Nova Files scenario: ships, outfits, missions, landing pictures, and splash screens load on top of Nova. It also includes a small asteroid fix and music.",
       "tags": [
-        "story"
+        "story",
+        "ships"
       ],
-      "isTotalConversion": true,
+      "isTotalConversion": false,
       "downloadURLs": [
         "https://download.escape-velocity.games/Heart%20and%20Sol%20Beta.zip"
       ],
@@ -958,7 +966,7 @@
       "author": "Community (author not stated)",
       "version": "0.3.5",
       "summary": "A large work-in-progress total conversion with its own galaxy and several episodes.",
-      "description": "Aftermath v0.3.5, a big in-development total conversion with a core, galaxy and landing-art data set plus separately playable episodes (one at a time). The readme says to keep the Nova Files folder clear of the stock data except the race movies and sounds, and to use EV Nova 1.0.2.",
+      "description": "Aftermath v0.3.5, a big in-development total conversion with a core, galaxy and landing-art data set plus separately playable episodes (one at a time). The readme says to keep the Nova Files folder clear of the stock data except the race movies and sounds, and to use EV Nova 1.0.2. The archive does not use a Nova Files folder: the playable .rez files are inside AM Data Folder, and the episodes are separate. NovaSwift can load those files, but they are nested parts of the download rather than a ready-made scenario swap, and the author's readme still expects stock Nova Files to be cleared first.",
       "tags": [
         "story"
       ],
@@ -976,7 +984,10 @@
       "popularity": 2,
       "iconURL": "https://static.wikitide.net/evnovawiki/9/9e/Aftermath_Logo.png",
       "screenshotURLs": [
-        "https://static.wikitide.net/evnovawiki/9/99/Aftermath_Intro.png"
+        "https://static.wikitide.net/evnovawiki/9/99/Aftermath_Intro.png",
+        "https://ragashingo.com/wp-content/uploads/2019/12/Adek-Loral.jpg",
+        "https://ragashingo.com/wp-content/uploads/2019/12/Firebrand.jpg",
+        "https://ragashingo.com/wp-content/uploads/2019/12/Gungungun.jpg"
       ]
     },
     {
@@ -1003,12 +1014,7 @@
       "permissionQuote": "This plugin may be freely distributed as long as it is not modified in any way and it is accompanied by this file.",
       "permissionSource": "EVN Cheater - Read Me!.txt (inside the original download)",
       "originalSource": "Ambrosia Software EV Nova add-ons archive (mirrored at cytheraguides.com/archives/ambrosia_addons/evn/): Cheats/1218_EVNCheater100.sit.hqx, uploaded 2002/04/11",
-      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/evn-cheater-icon.png",
-      "screenshotURLs": [
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/evn-cheater-screenshot-1.png",
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/evn-cheater-screenshot-2.png",
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/evn-cheater-screenshot-3.png"
-      ]
+      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/evn-cheater-icon.png"
     },
     {
       "id": "aggressor",
@@ -1034,10 +1040,7 @@
       "permissionQuote": "You may freely distribute this plugin, but please include this readme.",
       "permissionSource": "Read Me (inside the original download)",
       "originalSource": "Ambrosia Software EV Nova add-ons archive (mirrored at cytheraguides.com/archives/ambrosia_addons/evn/): Plugins/1454_Aggressor.sit.bin, uploaded 2003/06/13",
-      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/aggressor-icon.png",
-      "screenshotURLs": [
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/aggressor-screenshot-1.png"
-      ]
+      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/aggressor-icon.png"
     },
     {
       "id": "hyper-etheric-engine",
@@ -1063,10 +1066,7 @@
       "permissionQuote": "This pulg-in is made freely avaliable to all, provided it is distributed unaltered and with thie README file attatched.",
       "permissionSource": "README (inside the original download)",
       "originalSource": "Ambrosia Software EV Nova add-ons archive (mirrored at cytheraguides.com/archives/ambrosia_addons/evn/): Plugins/1709_Hyper-Etheric_Engine_1.0.hqx, uploaded 2003/06/19",
-      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/hyper-etheric-engine-icon.png",
-      "screenshotURLs": [
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/hyper-etheric-engine-screenshot-1.png"
-      ]
+      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/hyper-etheric-engine-icon.png"
     },
     {
       "id": "irish-flag",
@@ -1092,12 +1092,7 @@
       "permissionQuote": "Feel free to distribute this plug-in to anyone you meet.",
       "permissionSource": "Read Me.txt (inside the original download)",
       "originalSource": "Ambrosia Software EV Nova add-ons archive (mirrored at cytheraguides.com/archives/ambrosia_addons/evn/): Plugins/1733_Irish_Flag.sit.hqx, uploaded 2005/03/17",
-      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/irish-flag-icon.png",
-      "screenshotURLs": [
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/irish-flag-screenshot-1.png",
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/irish-flag-screenshot-2.png",
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/irish-flag-screenshot-3.png"
-      ]
+      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/irish-flag-icon.png"
     },
     {
       "id": "lucrative-privateering",
@@ -1123,11 +1118,7 @@
       "permissionQuote": "This plug-in is distributed as Freeware. You may copy it, and distribute it as long as this Read Me file is included in the same folder.",
       "permissionSource": "Read Me OS 9.txt (inside the original download)",
       "originalSource": "Ambrosia Software EV Nova add-ons archive (mirrored at cytheraguides.com/archives/ambrosia_addons/evn/): Plugins/1770_lucrativeprivateering95A28.hqx, uploaded 2002/04/15",
-      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/lucrative-privateering-icon.png",
-      "screenshotURLs": [
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/lucrative-privateering-screenshot-1.png",
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/lucrative-privateering-screenshot-2.png"
-      ]
+      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/lucrative-privateering-icon.png"
     },
     {
       "id": "more-bays",
@@ -1154,12 +1145,7 @@
       "permissionQuote": "this plug-in may be distributed freely as long as it is unmodified and this readme is included. No charge may be made for it (other than for the media it is transferred on or call charges to the internet) without the express permission of the author.",
       "permissionSource": "Readme.txt (inside the original download)",
       "originalSource": "Ambrosia Software EV Nova add-ons archive (mirrored at cytheraguides.com/archives/ambrosia_addons/evn/): Plugins/1813_More_baysv1.0.sit.hqx, uploaded 2003/08/03",
-      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/more-bays-icon.png",
-      "screenshotURLs": [
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/more-bays-screenshot-1.png",
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/more-bays-screenshot-2.png",
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/more-bays-screenshot-3.png"
-      ]
+      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/more-bays-icon.png"
     },
     {
       "id": "polaris-hypergates",
@@ -1235,12 +1221,7 @@
       "permissionQuote": "This DYNA Systems product is free for non-commercial use. It must not be sold and it cannot be included with a commercial product without DYNA Systems express written permission. Permission is hereby expressly granted for - FTP site operators - online services - publishers of freeware/shareware compilations on CD-ROM or similar media - operators of both pay and free BBS systems to distribute this EV Nova plug-in without any compensation to DYNA Systems, provided it is distributed unmodified and with all supporting files.",
       "permissionSource": "Trader's Paradise 1.0 ReadMe (inside the original download)",
       "originalSource": "Ambrosia Software EV Nova add-ons archive (mirrored at cytheraguides.com/archives/ambrosia_addons/evn/): Plugins/2123_TradersParadise_1.0.sit.hqx, uploaded 2003/04/16",
-      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/traders-paradise-icon.png",
-      "screenshotURLs": [
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/traders-paradise-screenshot-1.png",
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/traders-paradise-screenshot-2.png",
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/traders-paradise-screenshot-3.png"
-      ]
+      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/traders-paradise-icon.png"
     },
     {
       "id": "spray-cans",
@@ -1266,12 +1247,7 @@
       "permissionQuote": "Copyright (c) 2007 Iggyzor Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License.",
       "permissionSource": "ReadMe.rtf (inside the original download)",
       "originalSource": "Ambrosia Software EV Nova add-ons archive (mirrored at cytheraguides.com/archives/ambrosia_addons/evn/): Plugins/2074_SprayCans.zip, uploaded 2007/11/08",
-      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/spray-cans-icon.png",
-      "screenshotURLs": [
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/spray-cans-screenshot-1.png",
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/spray-cans-screenshot-2.png",
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/spray-cans-screenshot-3.png"
-      ]
+      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/spray-cans-icon.png"
     },
     {
       "id": "buyable-ships",
@@ -1324,11 +1300,7 @@
       "permissionQuote": "feel free to edit and distribute as long as you include in the descriptions (at outfitter, etc.) that I had the original idea.......",
       "permissionSource": "ReadMe.txt (inside the original download)",
       "originalSource": "Ambrosia Software EV Nova add-ons archive (mirrored at cytheraguides.com/archives/ambrosia_addons/evn/): Plugins/3209_DisabloBeam.zip, uploaded 2009/03/02",
-      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/disablo-beam-icon.png",
-      "screenshotURLs": [
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/disablo-beam-screenshot-1.png",
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/disablo-beam-screenshot-2.png"
-      ]
+      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/disablo-beam-icon.png"
     },
     {
       "id": "evn-battle-arena",
@@ -1355,12 +1327,7 @@
       "permissionQuote": "This plug is to be considered entirely free-ware. While I don't mind you downloading it and then sharing it amongst others, I must respectfully request that this read-me be included and that it be done for free.",
       "permissionSource": "EVNBattleArenaReadMe.htm (inside the original download)",
       "originalSource": "Ambrosia Software EV Nova add-ons archive (mirrored at cytheraguides.com/archives/ambrosia_addons/evn/): Plugins/1605_EVN_Battle_Arena.zip, uploaded 2007/12/11",
-      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/evn-battle-arena-icon.png",
-      "screenshotURLs": [
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/evn-battle-arena-screenshot-1.png",
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/evn-battle-arena-screenshot-2.png",
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/evn-battle-arena-screenshot-3.png"
-      ]
+      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/evn-battle-arena-icon.png"
     },
     {
       "id": "drones",
@@ -1416,11 +1383,7 @@
       "permissionQuote": "Feel free to distribute this plug-in.",
       "permissionSource": "READ ME! (inside the original download)",
       "originalSource": "archive.org item EVO_Ported \"Archive of Ported EVO Plug-ins (REZ)\": EVO/Plugins/E/Emalgha Heavy Ships 1.2.zip",
-      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/emalgha-heavy-ships-icon.png",
-      "screenshotURLs": [
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/emalgha-heavy-ships-screenshot-1.png",
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/emalgha-heavy-ships-screenshot-2.png"
-      ]
+      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/emalgha-heavy-ships-icon.png"
     },
     {
       "id": "strange-asteroid",
@@ -1450,10 +1413,7 @@
       "permissionQuote": "The Strange Asteroid plugin for Escape Velocity: Override may be distributed freely in any form, as long as this document accompanies it.",
       "permissionSource": "Read Me (inside the original download)",
       "originalSource": "archive.org item EVO_Ported \"Archive of Ported EVO Plug-ins (REZ)\": EVO/Plugins/S/Strange Asteroid.zip",
-      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/strange-asteroid-icon.png",
-      "screenshotURLs": [
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/strange-asteroid-screenshot-1.png"
-      ]
+      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/strange-asteroid-icon.png"
     },
     {
       "id": "dilithium",
@@ -1541,10 +1501,7 @@
       "permissionQuote": "This product may be distributed freely, so long as this README is included.",
       "permissionSource": "Raiders.txt (inside the original download)",
       "originalSource": "archive.org item ev_20250301 \"Archive of Ported EV Classic Plug-ins (REZ)\": Plugins/R/Raiders 1.2.zip",
-      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/raiders-icon.png",
-      "screenshotURLs": [
-        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/raiders-screenshot-1.png"
-      ]
+      "iconURL": "https://github.com/SirStig/NovaSwift-Plugins/releases/download/archive-v1/raiders-icon.png"
     },
     {
       "id": "missions-impossible",
@@ -1724,11 +1681,6 @@
       ],
       "isTotalConversion": false,
       "iconURL": "https://nationsims.neocities.org/Games/ev/nk/n-k-masthead.jpg",
-      "screenshotURLs": [
-        "https://nationsims.neocities.org/Games/ev/nk/pics/starlord.jpg",
-        "https://nationsims.neocities.org/Games/ev/nk/pics/griffin.jpg",
-        "https://nationsims.neocities.org/Games/ev/nk/pics/fshuttle.jpg"
-      ],
       "downloadURLs": [
         "https://nationsims.neocities.org/Games/ev/nk/plugs/KTech_Outfits.zip"
       ],
@@ -2210,6 +2162,41 @@
       ],
       "addedDate": "2026-11-24",
       "popularity": 0
+    },
+    {
+      "id": "supernova-graphical-overhaul",
+      "name": "SuperNOVA Graphical Overhaul",
+      "author": "SharkyNebula (Supernova Shipyard); Nova adaptation by DrFiveMinusMinus",
+      "version": "1.8.1",
+      "summary": "Replaces Nova's ships, planets, shots, and some interface art with larger Supernova Shipyard graphics.",
+      "description": "A graphics plug-in for the base Nova scenario. It replaces ship sprites, target and shipyard pictures, planets, projectiles, explosions, and some dialog and interface art. It does not add the extra ships from Supernova Shipyard, and it does not replace Nova Files.\n\nThis package is Nexus Mods 1.8.1 (Great Texturing). SharkyNebula made the ship art; DrFiveMinusMinus first adapted it to Nova. The author's README licenses it under CC BY-NC-SA 4.0, so credit SharkyNebula and Supernova Shipyard if you build on it. NovaSwift repacked the 7-Zip into a zip without changing the plug-in files, because the app cannot open 7-Zip.\n\nThe smaller-fighter files stay in Optional and stay off until you enable that part. Weapon and rebalance plug-ins should load after this one.",
+      "tags": [
+        "graphics"
+      ],
+      "isTotalConversion": false,
+      "downloadURLs": [
+        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/supernova-go-1.8.1/supernova-graphical-overhaul-1.8.1.zip"
+      ],
+      "sha256": "0322594271bb98d66b6a85967235958c095cec38ff499c1f8c23fcc11f4b2a7f",
+      "sizeBytes": 199199897,
+      "homepageURL": "https://www.nexusmods.com/escapevelocitynova/mods/6",
+      "license": "CC BY-NC-SA 4.0. Redistribution permitted with credit (quoted in permissionQuote).",
+      "minNovaSwiftVersion": "1.0",
+      "dependencies": [],
+      "addedDate": "2026-11-30",
+      "popularity": 14,
+      "rehosted": true,
+      "permissionQuote": "As per the terms of that mod, the contents of this mod are available under the Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) license.",
+      "permissionSource": "README.md (inside the original download)",
+      "originalSource": "Nexus Mods escapevelocitynova/mods/6, file SuperNOVA-Graphical-Overhaul 1.8.1 Great Texturing-6-1-8-1-1715199211.7z",
+      "screenshotURLs": [
+        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/supernova-go-1.8.1/supernova-go-shipyard.webp",
+        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/supernova-go-1.8.1/supernova-go-combat.webp",
+        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/supernova-go-1.8.1/supernova-go-hail.webp",
+        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/supernova-go-1.8.1/supernova-go-fleet.webp",
+        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/supernova-go-1.8.1/supernova-go-ships.webp",
+        "https://github.com/SirStig/NovaSwift-Plugins/releases/download/supernova-go-1.8.1/supernova-go-planets.webp"
+      ]
     }
   ]
 }
