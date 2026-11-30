@@ -409,7 +409,11 @@
       "minNovaSwiftVersion": "1.0",
       "dependencies": [],
       "addedDate": "2026-10-10",
-      "popularity": 9
+      "popularity": 9,
+      "screenshotURLs": [
+        "https://staticdelivery.nexusmods.com/mods/3293/images/9/9-1642532690-714407615.png",
+        "https://staticdelivery.nexusmods.com/mods/3293/images/9/9-1642532583-1106028612.png"
+      ]
     },
     {
       "id": "starfleet-adventures",
@@ -595,7 +599,13 @@
         "ev-override-for-nova"
       ],
       "addedDate": "2026-10-10",
-      "popularity": 2
+      "popularity": 2,
+      "screenshotURLs": [
+        "https://staticdelivery.nexusmods.com/mods/3293/images/7/7-1640673944-1645142.png",
+        "https://staticdelivery.nexusmods.com/mods/3293/images/7/7-1640674056-1875987784.png",
+        "https://staticdelivery.nexusmods.com/mods/3293/images/7/7-1640674063-1950463147.png",
+        "https://staticdelivery.nexusmods.com/mods/3293/images/7/7-1640674069-1704432430.png"
+      ]
     },
     {
       "id": "ev-game-expander",
@@ -2196,7 +2206,8 @@
         "https://github.com/SirStig/NovaSwift-Plugins/releases/download/supernova-go-1.8.1/supernova-go-fleet.webp",
         "https://github.com/SirStig/NovaSwift-Plugins/releases/download/supernova-go-1.8.1/supernova-go-ships.webp",
         "https://github.com/SirStig/NovaSwift-Plugins/releases/download/supernova-go-1.8.1/supernova-go-planets.webp"
-      ]
+      ],
+      "featured": true
     }
   ]
 }

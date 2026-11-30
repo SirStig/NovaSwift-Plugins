@@ -147,6 +147,10 @@
           "type": "integer",
           "minimum": 0
         },
+        "featured": {
+          "description": "Pin this plug-in at the front of the Featured row.",
+          "type": "boolean"
+        },
         "rehosted": {
           "description": "True when the file is hosted by this project (a release asset here) rather than at the author's own link. Only allowed with a permission quote.",
           "type": "boolean"
